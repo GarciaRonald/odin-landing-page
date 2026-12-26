@@ -3,7 +3,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    outline: 1px solid lightblue;
+    /* outline: 1px solid lightblue; */
 }
 
 body {
@@ -33,4 +33,44 @@ body {
 .nav .links a {
     text-decoration: none;
     color: inherit;
+}
+
+/* Hero section styles */
+.hero {
+    background-color: #1F2937;
+    color: #F9FAF8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero .hero-signup,
+.hero .hero-image {
+    width: 50%;
+}
+
+.hero .hero-signup h1 {
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.hero .hero-signup p {
+    font-size: 18px;
+    color: #E5E7EB
+}
+
+.hero .hero-signup button {
+    width: 110px;
+    height: 30px;
+    font-size: 16px;
+    background-color: #3882F6;
+    color: inherit;
+    border: none;
+    border-radius: 6px;
+
+.hero .hero-image {
+    color: #E5E7EB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
