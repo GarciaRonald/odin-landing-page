@@ -23,3 +23,7 @@ body {
 .hero-image {
     width: 50%;
 }
+
+.info-card-container {
+    display: flex;
+}
