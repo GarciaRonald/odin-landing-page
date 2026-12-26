@@ -14,3 +14,12 @@ body {
     justify-content: space-between;
     align-items: center;
 }
+
+.hero {
+    display: flex;
+}
+
+.hero-text,
+.hero-image {
+    width: 50%;
+}
