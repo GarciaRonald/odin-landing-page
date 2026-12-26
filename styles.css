@@ -1,3 +1,4 @@
+/* Global styles */
 * {
     margin: 0;
     padding: 0;
@@ -7,4 +8,29 @@
 
 body {
     font-family: Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Navigation styles */
+.nav {
+    background-color: #1F2937;
+    color: #F9FAF8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav .links ul {
+    list-style: none;
+    display: flex;
+    gap: 16px;
+}
+
+.nav .links a {
+    text-decoration: none;
+    color: inherit;
 }
