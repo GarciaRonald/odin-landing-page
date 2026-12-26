@@ -28,6 +28,21 @@ body {
     display: flex;
 }
 
+.cta-inner-container {
+    display: flex;
+}
+
+.cta-text {
+    width: 75%;
+}
+
+.cta-button {
+    width: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 #footer {
     display: flex;
     justify-content: center;
