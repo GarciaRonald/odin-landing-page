@@ -10,6 +10,27 @@ body {
     font-family: Roboto, Helvetica, Arial, sans-serif;
 }
 
+.nav,
+.footer {
+    height: 60px;
+}
+
+.hero,
+.information,
+.quote,
+.call-to-action {
+    height: 300px;
+}
+
+.nav,
+.hero,
+.information,
+.quote,
+.call-to-action,
+.footer {
+    padding: 0 15%;
+}
+
 /* Navigation styles */
 .nav {
     background-color: #1F2937;
@@ -121,7 +142,7 @@ body {
     align-items: center;
 }
 .call-to-action .cta-container {
-    width: 60%;     /* This is temporary */
+    width: 100%;
     background-color: #3882F6;
     color: #E5E7EB;
     border-radius: 10px;
