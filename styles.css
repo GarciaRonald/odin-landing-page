@@ -60,14 +60,24 @@ body {
 .hero {
     background-color: #1F2937;
     color: #F9FAF8;
+    padding-top: 3%;
+    padding-bottom: 3%;
     display: flex;
+    gap: 10px;
     justify-content: center;
-    align-items: center;
+    align-items: stretch;
 }
 
 .hero .hero-signup,
 .hero .hero-image {
     width: 50%;
+    flex: 1;
+}
+
+.hero .hero-signup {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
 .hero .hero-signup h1 {
@@ -91,6 +101,7 @@ body {
 }
 
 .hero .hero-image {
+    background-color: gray;
     color: #E5E7EB;
     display: flex;
     justify-content: center;
