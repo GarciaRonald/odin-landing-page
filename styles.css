@@ -124,6 +124,7 @@ body {
     width: 60%;     /* This is temporary */
     background-color: #3882F6;
     color: #E5E7EB;
+    border-radius: 10px;
     display: flex;
     justify-content: center;
     align-items: center;
