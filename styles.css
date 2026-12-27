@@ -162,6 +162,7 @@ body {
 }
 .call-to-action .cta-container {
     width: 100%;
+    padding: 50px 100px;
     background-color: #3882F6;
     color: #E5E7EB;
     border-radius: 10px;
@@ -171,7 +172,7 @@ body {
 }
 
 .call-to-action .cta-container .cta-text {
-    width: 70%;
+    width: 80%;
 }
 
 .call-to-action .cta-container .cta-text h2 {
@@ -179,16 +180,15 @@ body {
 }
 
 .call-to-action .cta-container .cta-button {
-    width: 30%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    width: 20%;
+    text-align: right;
 }
 
 .call-to-action .cta-container .cta-button button {
     width: 110px;
     height: 30px;
     font-size: 16px;
+    text-align: center;
     background-color: #3882F6;
     color: inherit;
     border: 2px solid #E5E7EB;
