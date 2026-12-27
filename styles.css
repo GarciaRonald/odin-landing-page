@@ -113,3 +113,43 @@ body {
     font-weight: bold;
     text-align: right;
 }
+
+/* Call to action section styles */
+.call-to-action {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.call-to-action .cta-container {
+    width: 60%;     /* This is temporary */
+    background-color: #3882F6;
+    color: #E5E7EB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.call-to-action .cta-container .cta-text {
+    width: 70%;
+}
+
+.call-to-action .cta-container .cta-text h2 {
+    font-size: 36px;
+}
+
+.call-to-action .cta-container .cta-button {
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.call-to-action .cta-container .cta-button button {
+    width: 110px;
+    height: 30px;
+    font-size: 16px;
+    background-color: #3882F6;
+    color: inherit;
+    border: 2px solid #E5E7EB;
+    border-radius: 6px;
+}
